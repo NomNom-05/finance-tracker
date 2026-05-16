@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finance Tracker App</title>
+
+    <link rel="stylesheet" href="style/style_finance.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <h2>💸 FinanceTracker</h2>
+    </div>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="lab.html">Lab</a></li>
+            <li><a href="finance.html" class="active">Tracker</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="container">
+
+    <h1>Finance Tracker</h1>
+
+    <div class="dashboard">
+
+        <div class="card income-card">
+            <h3>Thu nhập</h3>
+            <p id="total-income">0 VND</p>
+        </div>
+
+        <div class="card expense-card">
+            <h3>Chi tiêu</h3>
+            <p id="total-expense">0 VND</p>
+        </div>
+
+    </div>
+
+    <div class="balance">
+        <h2>Số dư</h2>
+        <p id="balance">0 VND</p>
+    </div>
+
+    <div class="chart-box">
+        <canvas id="myChart"></canvas>
+    </div>
+
+    <div class="form">
+
+        <input type="text" id="desc" placeholder="Nội dung">
+
+        <input type="number" id="amount" placeholder="Số tiền">
+
+        <select id="type">
+            <option value="income">Thu</option>
+            <option value="expense">Chi</option>
+        </select>
+
+        <button onclick="addTransaction()">
+            Thêm giao dịch
+        </button>
+
+    </div>
+
+    <div class="filter">
+        <button onclick="setFilter('all')">Tất cả</button>
+        <button onclick="setFilter('income')">Thu</button>
+        <button onclick="setFilter('expense')">Chi</button>
+    </div>
+
+    <ul id="list"></ul>
+
+</div>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
